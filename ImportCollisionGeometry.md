@@ -26,7 +26,10 @@ A collision model (.coll) tag with BSP physics and MOPP code blocks can be used 
 * the BSP physics block in the coll tag has a tag reference field that MUST reference the parent model (.hlmt) tag, or the game will crash upon model interaction.
 
 ## Troubleshooting & Common Errors
+Most errors will automatically print out a list of coordinates at which to find the geometry elements that are causing errors. These coordinates are printed in both Y-Up (3DS Max etc) and Z-Up (Blender) axis conventions.
 * `###ERROR Failed to split surface!`
 This uncommon error usually occurs when the model is either too highly detailed or too small to allow the BSP generator to effectively split surfaces. Check that you have scaled your model correctly according to the model requirements section above.
+* `###ERROR: Edge with below vertices is open!`
+An open edge is an edge of a surface that does not contact any other surfaces. To avoid having any open edges, your model must be a completely closed shape. Use the coordinates listed to find the problem edge, and close any openings in the model that are present there.
 
 
