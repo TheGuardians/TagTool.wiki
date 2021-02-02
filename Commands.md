@@ -1,13 +1,17 @@
-# Tag Editing
+# Cache Editing
 * [[EditTag|EditTag]]
-* [[SetField|SetField]]
 * [[ListTags|ListTags]]
 * [[DuplicateTag|DuplicateTag]]
 * [[StringID|StringID]]
 * [[SetString|SetString]]
 * [[NameTag|NameTag]]
-* [[SaveTagNames|SaveTagNames]]
 * [[ForEach|ForEach]]
+* [[SaveTagNames|SaveTagNames]]
+
+# Tag Editing
+* [[SetField|SetField]]
+* [[ForEach|ForEach]]
+* [[ListFields|ListFields]]
 
 # Porting
 * [[OpenCacheFile|OpenCacheFile]]
