@@ -18,10 +18,12 @@ In addition to the built-in Unicode characters tied to game functionality, you c
 
 ## Notes
 When using a Unicode character in a string, the '\u' portion simply declares the following text to be a Unicode character, while the 'E000' portion is the actual Unicode character reference.
+
 To split the line of the resulting string printed in game, for instance if you want to put your font image on a new line below the text "Hold E to pick up" just use |n, no spaces before or after.
 
 ## Example
 `setstring english pr_pickup "\uE461 \uE45F to pick up|n\uE12A"`
 E461 and E45F being "Press" and "E" if you're on mouse+keyboard with your default activation key set to E. |n splits the line and E12A is a font package reference to an image of the plasma rifle schematic.
+
 The resulting string in game looks a little something like this:
 ![Example image](https://i.imgur.com/rMMV3wP.png)
