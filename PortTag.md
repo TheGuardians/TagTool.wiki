@@ -25,7 +25,7 @@ Options are space-delimited, and any number of options can be set at once. Place
 * GenerateShaders - Attempt to generate shaders.
 * MPobject - Add a multiplayerobject block for spawnable tag types.
 
-### Options enabled by default 
+### Options Enabled By Default 
 * Recursive
 * Audio
 * Elites
