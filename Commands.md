@@ -9,9 +9,12 @@
 * [[SaveTagNames|SaveTagNames]]
 
 # Tag Editing
+Tag editing commands can be accessed when a tag has been opened for editing using the EditTag Command.
 * [[SetField|SetField]]
 * [[ForEach|ForEach]]
 * [[ListFields|ListFields]]
+* [[RemoveBlockElements|RemoveBlockElements]]
+* [[AddBlockElements|AddBlockElements]]
 
 # Porting
 * [[OpenCacheFile|OpenCacheFile]]
