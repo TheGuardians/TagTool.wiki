@@ -25,7 +25,7 @@ To split the line of the resulting string printed in game, for instance if you w
 
 ## Example
 `setstring english pr_pickup "\uE461 \uE45F to pick up|n\uE12A"`
-E461 and E45F being "Press" and "<E>" if you're on mouse+keyboard with your default activation key set to E. |n splits the line and E12A is a font package reference to an image of the plasma rifle schematic.
+E461 and E45F being "Press" and "<<E>>" if you're on mouse+keyboard with your default activation key set to E. |n splits the line and E12A is a font package reference to an image of the plasma rifle schematic.
 
 The resulting string in game looks a little something like this:
 
