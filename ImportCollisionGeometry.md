@@ -31,5 +31,7 @@ Most errors will automatically print out a list of coordinates at which to find 
 This uncommon error usually occurs when the model is either too highly detailed or too small to allow the BSP generator to effectively split surfaces. Check that you have scaled your model correctly according to the model requirements section above.
 * `###ERROR: Edge with below vertices is open!`
 An open edge is an edge of a surface that does not contact any other surfaces. To avoid having any open edges, your model must be a completely closed shape. Use the coordinates listed to find the problem edge, and close any openings in the model that are present there.
+* `###ERROR: Face # did not have exactly 3 vertices!`
+This error occurs when you have a polygon in your model that has two overlapping vertices. Make sure to use the clean up tools in your 3D modeling software of choice to remove invalid and incomplete polygons.
 
 
