@@ -1,3 +1,5 @@
+The extractmodel command can be used in either the collision model or the render model context to extract the geometry data from the respective tag.
+
 # Render Model Context
 The extract model command when used in a render model (.mode) tag context extracts the render model to .obj, .amf, or .dae format at the location specified.
 
