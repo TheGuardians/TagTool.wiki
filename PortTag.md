@@ -1,4 +1,4 @@
-Ports a tag from the cache in the porting-context to the current base cache.
+Ports a tag from the cache in the porting-context to the current base cache. See [[OpenCacheFile|OpenCacheFile]] to learn how to open a cache file in the porting-context.
 ## Usage
 `PortTag [Options] <tag>`
 - tag - Name of the tag you want to port.
