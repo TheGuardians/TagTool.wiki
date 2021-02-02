@@ -46,7 +46,7 @@ String Id\'s fields use the value of a string id.
 ### Usage
 `setfield <field name> <string id>`
 - field name - the name of the field you would like to edit.
-- string id - the name of an existing string id, if the string id doesn\'t exist, you will need to create it with the stringid command.
+- string id - the name of an existing string id, if the string id doesn\'t exist, you will need to create it with the [[stringid|stringid]] command.
 
 ## Tag References
 Tag reference fields reference other tags in the cache.
