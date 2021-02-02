@@ -24,3 +24,8 @@
 * [[ExtractModel|ExtractModel]]
 
 ## Physics Model Commands
+
+## Shader Commands
+* [[Template-Generation|Template Generation]]
+* [[Shader-Generation|Shader Generation]]
+* [[Bitmap-Generation|Bitmap Generation]]
