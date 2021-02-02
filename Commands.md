@@ -17,6 +17,7 @@ Tag editing commands can be accessed when a tag has been opened for editing usin
 * [[AddBlockElements|AddBlockElements]]
 * [[CopyBlockElements|CopyBlockElements]]
 * [[PasteBlockElements|PasteBlockElements]]
+* [[SaveTagChanges|SaveTagChanges]]
 
 # Porting
 * [[OpenCacheFile|OpenCacheFile]]
