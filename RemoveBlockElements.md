@@ -1,4 +1,4 @@
-Removes block element(s) from a specified index of a specific tag block in the current tag definition..
+Removes block element(s) from a specified index of a specific tag block in the current tag definition.
 ## Usage
 `RemoveBlockElements <block name> [amount = 1] [index = *]`
 * block name - Name of the block you want to remove.
