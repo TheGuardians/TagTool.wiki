@@ -16,6 +16,8 @@ Along side the normal use of setting a string to a word or phrase, you can also 
 ## Font Package Unicode
 In addition to the built-in Unicode characters tied to game functionality, you can also refer to an image in the font package by Unicode character. To find the specific Unicode desired, open up the font package with Zedds Font Packager (https://github.com/Lord-Zedd/FontPackager), browse to the image in the font that you want (weapon schematics are typically stored in conduit-18, medals in conduit-16) and hover your mouse over the image. The first line that pops up in the description box titled 'Unicode:' is the line you're after, the text beginning with E followed by 3 numbers is the Unicode character reference. The Energy Sword, for example, is Unicode character E119.
 
+![Font Package Example](https://i.imgur.com/pgcRXB0.png)
+
 ## Notes
 When using a Unicode character in a string, the '\u' portion simply declares the following text to be a Unicode character, while the 'E000' portion is the actual Unicode character reference.
 
