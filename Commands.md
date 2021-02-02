@@ -7,7 +7,10 @@
 * [[SetString|SetString]]
 * [[NameTag|NameTag]]
 * [[SaveTagNames|SaveTagNames]]
+* [[ForEach|ForEach]]
 
+# Porting
+* [[OpenCacheFile|OpenCacheFile]]
 
 # Modeling
 
