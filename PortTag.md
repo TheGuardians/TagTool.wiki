@@ -37,5 +37,3 @@ Options are space-delimited, and any number of options can be set at once. Place
 * Print
 * Merge
 * GenerateShaders
-
-*Any option can be negated by prefixing it with \`!`\.
