@@ -33,5 +33,7 @@ This uncommon error usually occurs when the model is either too highly detailed 
 An open edge is an edge of a surface that does not contact any other surfaces. To avoid having any open edges, your model must be a completely closed shape. Use the coordinates listed to find the problem edge, and close any openings in the model that are present there.
 * `###ERROR: Face # did not have exactly 3 vertices!`
 This error occurs when you have a polygon in your model that has two overlapping vertices. Make sure to use the clean up tools in your 3D modeling software of choice to remove invalid and incomplete polygons.
+* `###ERROR: Edge between the following vertices is contacted by more than two surfaces!!`
+Only two surfaces may share an edge. Use the printed coordinates to find the region in your model where more than two surfaces meet, and adjust the model to ensure that only two surfaces share a single edge.
 
 
