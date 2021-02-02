@@ -1,4 +1,4 @@
-The foreach command can be used to execute another command on a set of tags specified using a provided filter.
+The foreach command can be used to execute another command on a set of tags or tag blocks specified using a provided filter.
 
 # ForEach On Tags
 Executes a command on every instance of the specified tag group.
