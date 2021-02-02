@@ -1,5 +1,6 @@
 # Tag Editing
 * [[EditTag|EditTag]]
+* [[DuplicateTag|DuplicateTag]]
 * [[SetField|SetField]]
 * [[StringID|StringID]]
 * [[SetString|SetString]]
