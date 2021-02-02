@@ -10,7 +10,7 @@ Adds a new stringID to the cache.
 Displays the string corresponding to an ID value.
 ## Usage
 `StringId Get <id>`
-* id - the name of the string you would like to add.
+* id - the hexadecimal ID of the stringID you would like to retrieve the string value of.
 
 # StringId List
 Lists stringIDs in the cache, optionally filtering them.
