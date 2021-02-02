@@ -21,4 +21,8 @@ A collision model (.coll) tag with BSP physics and MOPP code blocks can be used 
 * the model (.hlmt) tag associated with the scenery (.scen) tag must NOT reference a physics model (.phmo) tag, or the collision on the scenery object will not be functional.
 * the BSP physics block in the coll tag has a tag reference field that MUST reference the parent model (.hlmt) tag, or the game will crash upon model interaction.
 
+## Troubleshooting & Common Errors
+* `###ERROR Failed to split surface!`
+This uncommon error usually occurs when the model is either too highly detailed or too small to allow the BSP generator to effectively split surfaces. Check that you have scaled your model correctly according to the model requirements section above.
+
 
