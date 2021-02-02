@@ -16,7 +16,7 @@ Models imported using this command must have:
 * no overlapping surfaces
 * no more than 65535 edges, vertices, or surfaces
 
-## Scale and Axis Conventions
+### Scale and Axis Conventions
 * Halo works at a scale that is 1/100 the scale of most common 3D modeling programs which use m (meters) as their base unit. To compensate for this, TagTool geometry importers scale down models to 1/100 of their size during the import process. When scaling your model, keep in mind that master chief is approximately 1.7m in standard scale.
 * Halo uses a Y-up axis convention, similar to many 3D modeling programs such as Autodesk 3DS Max. Blender, another common 3D modeling program, uses a Z-up axis convention, which can result in a discrepancy between how your model appears in blender vs how your model appears in-game. For example, if a Halo/3DS Max coordinate was recorded as <x,y,z>, an equivalent Blender coordinate would be <x,-z,y>.
 
