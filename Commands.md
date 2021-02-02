@@ -1,12 +1,13 @@
 # Tag Editing
 * [[EditTag|EditTag]]
-* [[DuplicateTag|DuplicateTag]]
 * [[SetField|SetField]]
+* [[ListTags|ListTags]]
+* [[DuplicateTag|DuplicateTag]]
 * [[StringID|StringID]]
 * [[SetString|SetString]]
 * [[NameTag|NameTag]]
 * [[SaveTagNames|SaveTagNames]]
-* [[ListTags|ListTags]]
+
 
 # Modeling
 
