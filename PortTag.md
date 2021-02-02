@@ -1,9 +1,10 @@
-Opens a porting context with the specified cache file.
+Ports a tag from the cache in the porting-context to the current base cache.
 ## Usage
 `PortTag [Options] <tag>`
 - tag - Name of the tag you want to port.
 
 ## Options
+Options are space-delimited, and any number of options can be set at once. Place a ! before an option to disable it. For example, adding the option 'Audio' will enable audio porting, but adding the option !Audio will disable it.
 * Replace - Replace tags of the same name when porting.
 * Recursive - Recursively port all tag references available.
 * New - Create a new tag after the last index.
