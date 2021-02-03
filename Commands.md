@@ -49,5 +49,5 @@ Tag editing commands can be accessed when a tag has been opened for editing usin
 * [[ExtractBitmap|ExtractBitmap]]
 
 # Shaders
-* [[Template-Generation|Template Generation]]
-* [[Shader-Generation|Shader Generation]]
+* [[GenerateShader|GenerateShader]]
+* [[GenerateRenderMethod|GenerateRenderMethod]]
