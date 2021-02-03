@@ -42,7 +42,11 @@ Tag editing commands can be accessed when a tag has been opened for editing usin
 
 ## Physics Model Commands
 
-## Shader Commands
+# Bitmaps
+* [[GenerateBitmap|Bitmap Generation]]
+* [[ImportBitmap|Bitmap Importing]]
+* [[ExtractBitmap|Bitmap Extraction]]
+
+# Shaders
 * [[Template-Generation|Template Generation]]
 * [[Shader-Generation|Shader Generation]]
-* [[Bitmap-Generation|Bitmap Generation]]
