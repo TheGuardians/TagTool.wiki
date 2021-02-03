@@ -7,6 +7,7 @@
 * [[NameTag|NameTag]]
 * [[ForEach|ForEach]]
 * [[SaveTagNames|SaveTagNames]]
+* [[Quit|Quit]]
 
 # Tag Editing
 Tag editing commands can be accessed when a tag has been opened for editing using the EditTag Command.
@@ -20,6 +21,10 @@ Tag editing commands can be accessed when a tag has been opened for editing usin
 * [[SaveTagChanges|SaveTagChanges]]
 * [[EditBlock|EditBlock]]
 * [[PokeTagChanges|PokeTagChanges]]
+* [[ExportCommands|ExportCommands]]
+* [[ExitTo|ExitTo]]
+* [[Exit|Exit]]
+* [[Quit|Quit]]
 
 # Porting
 * [[OpenCacheFile|OpenCacheFile]]
