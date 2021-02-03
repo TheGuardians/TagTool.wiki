@@ -7,6 +7,7 @@
 * [[NameTag|NameTag]]
 * [[ForEach|ForEach]]
 * [[SaveTagNames|SaveTagNames]]
+* [[DumpLog|DumpLog]]
 * [[Quit|Quit]]
 
 # Tag Editing
