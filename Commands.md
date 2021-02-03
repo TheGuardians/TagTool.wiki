@@ -31,6 +31,7 @@ Tag editing commands can be accessed when a tag has been opened for editing usin
 * [[PortTag|PortTag]]
 * [[UpdateMapFiles|UpdateMapFiles]]
 * [[UseAudioCache|UseAudioCache]]
+* [[GenerateCampaignFile|GenerateCampaignFile]]
 
 # Modeling
 
