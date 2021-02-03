@@ -2,6 +2,7 @@
 * [[EditTag|EditTag]]
 * [[ListTags|ListTags]]
 * [[DuplicateTag|DuplicateTag]]
+* [[CreateTag|CreateTag]]
 * [[StringID|StringID]]
 * [[SetString|SetString]]
 * [[NameTag|NameTag]]
