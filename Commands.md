@@ -30,6 +30,7 @@ Tag editing commands can be accessed when a tag has been opened for editing usin
 * [[OpenCacheFile|OpenCacheFile]]
 * [[PortTag|PortTag]]
 * [[UpdateMapFiles|UpdateMapFiles]]
+* [[UseAudioCache|UseAudioCache]]
 
 # Modeling
 
