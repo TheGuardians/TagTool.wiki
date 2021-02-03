@@ -48,6 +48,10 @@ Tag editing commands can be accessed when a tag has been opened for editing usin
 * [[ImportBitmap|ImportBitmap]]
 * [[ExtractBitmap|ExtractBitmap]]
 
-# Shaders
+# Shader Generation
 * [[GenerateShader|GenerateShader]]
 * [[GenerateRenderMethod|GenerateRenderMethod]]
+
+# Sounds
+* [[ExportSound|ExportSound]]
+* [[ImportSound|ImportSound]]
