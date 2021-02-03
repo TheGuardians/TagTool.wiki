@@ -8,6 +8,7 @@
 * [[ForEach|ForEach]]
 * [[SaveTagNames|SaveTagNames]]
 * [[DumpLog|DumpLog]]
+* [[ExtractBitmaps|ExtractBitmaps]]
 * [[Quit|Quit]]
 
 # Tag Editing
