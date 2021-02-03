@@ -36,6 +36,7 @@ Tag editing commands can be accessed when a tag has been opened for editing usin
 
 ## Render Model Commands
 * [[ExtractModel|ExtractModel]]
+* [[ReplaceRenderGeometry|ReplaceRenderGeometry]]
 ## Collision Model Commands
 * [[ImportCollisionGeometry|ImportCollisionGeometry]]
 * [[ExtractModel|ExtractModel]]
