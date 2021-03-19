@@ -7,4 +7,6 @@
 * [[Bitmap Importing|Bitmap Importing]]
 ## For UI
 * [[UI Bitmap Importing|UI Bitmap Importing]]
+## General
+* [[Bitmap Upscaling|Bitmap Upscaling]]
 # Models
