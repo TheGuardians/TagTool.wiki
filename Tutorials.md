@@ -10,3 +10,5 @@
 ## General
 * [[Bitmap Upscaling|Bitmap Upscaling]]
 # Models
+## Replacement
+* [[Model Replacement|Model Replacement]]
